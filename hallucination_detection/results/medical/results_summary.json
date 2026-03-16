@@ -1,0 +1,75 @@
+{
+  "domain": "medical",
+  "results": [
+    {
+      "method": "Seeds Only (n=30)",
+      "domain": "medical",
+      "precision": "0.4641",
+      "recall": "0.8161",
+      "f1": "0.5917",
+      "accuracy": "0.51",
+      "auc_roc": "N/A",
+      "n_examples": "200"
+    },
+    {
+      "method": "Seeds + Snorkel",
+      "domain": "medical",
+      "precision": "0.4407",
+      "recall": "0.5977",
+      "f1": "0.5073",
+      "accuracy": "0.495",
+      "auc_roc": "N/A",
+      "n_examples": "200"
+    },
+    {
+      "method": "Self-Training",
+      "domain": "medical",
+      "precision": "0.4407",
+      "recall": "0.5977",
+      "f1": "0.5073",
+      "accuracy": "0.495",
+      "auc_roc": "N/A",
+      "n_examples": "200"
+    },
+    {
+      "method": "Co-Training",
+      "domain": "medical",
+      "precision": "0.4294",
+      "recall": "0.8736",
+      "f1": "0.5758",
+      "accuracy": "0.44",
+      "auc_roc": "N/A",
+      "n_examples": "200"
+    },
+    {
+      "method": "Self-Training + DistilBERT",
+      "domain": "medical",
+      "precision": "0.4198",
+      "recall": "0.3908",
+      "f1": "0.4048",
+      "accuracy": "0.5",
+      "auc_roc": "N/A",
+      "n_examples": "200"
+    },
+    {
+      "method": "Legal\u2192Medical (zero-shot)",
+      "domain": "medical",
+      "precision": "0.3803",
+      "recall": "0.3103",
+      "f1": "0.3418",
+      "accuracy": "0.48",
+      "auc_roc": "N/A",
+      "n_examples": "200"
+    },
+    {
+      "method": "Legal\u2192Medical (few-shot n=30)",
+      "domain": "medical",
+      "precision": "0.431",
+      "recall": "0.8621",
+      "f1": "0.5747",
+      "accuracy": "0.445",
+      "auc_roc": "N/A",
+      "n_examples": "200"
+    }
+  ]
+}
